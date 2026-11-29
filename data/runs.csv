@@ -1202,3 +1202,4 @@ at,wxm_ok,nws_ok,obs_ts,new_obs,fcst_issued,fcst_saved,errors
 2026-11-29T21:15:19Z,False,True,,False,2026-11-29T20:56:22+00:00,False,WeatherXM: https://api.weatherxm.com/api/v1/cells/8729ac626ffffff/devices: The read operation timed out
 2026-11-29T21:30:15Z,True,True,2026-11-29T21:29:00Z,True,2026-11-29T20:23:01+00:00,True,
 2026-11-29T21:45:12Z,True,True,2026-11-29T21:45:00Z,True,2026-11-29T20:56:22+00:00,False,
+2026-11-29T22:00:17Z,True,True,2026-11-29T22:00:00Z,True,2026-11-29T20:56:22+00:00,True,
