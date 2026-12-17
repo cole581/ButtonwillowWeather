@@ -2905,3 +2905,4 @@ ts,temp_c,dew_c,rh,wind_ms,gust_ms,wind_dir,precip_rate_mmh,precip_accum_mm,pres
 2026-12-17T11:29:00Z,2.72,2.0,95.0,0.0,0.0,64.0,0.0,0.0,1011.8,partly-cloudy-night,True,2026-12-17T11:30:24Z
 2026-12-17T11:45:00Z,2.5,1.78,95.0,0.53,1.0,306.0,0.0,0.0,1011.8,partly-cloudy-night,True,2026-12-17T11:45:31Z
 2026-12-17T11:57:00Z,2.67,1.95,95.0,0.5,1.0,260.0,0.0,0.0,1011.8,partly-cloudy-night,True,2026-12-17T12:00:22Z
+2026-12-17T12:11:00Z,2.22,1.5,95.0,0.5,1.0,337.0,0.0,0.0,1011.9,partly-cloudy-night,True,2026-12-17T12:15:12Z
