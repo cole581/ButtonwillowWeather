@@ -3952,3 +3952,4 @@ at,wxm_ok,nws_ok,obs_ts,new_obs,fcst_issued,fcst_saved,errors
 2026-12-28T16:15:18Z,True,True,2026-12-28T16:11:00Z,True,2026-12-28T15:56:21+00:00,True,
 2026-12-28T16:30:25Z,True,False,2026-12-28T16:29:00Z,True,,False,"NWS: https://api.weather.gov/gridpoints/HNX/52,37: HTTP Error 502: Bad Gateway"
 2026-12-28T16:45:19Z,True,True,2026-12-28T16:40:00Z,True,2026-12-28T15:56:21+00:00,False,
+2026-12-28T17:00:27Z,True,True,2026-12-28T16:54:00Z,True,2026-12-28T15:56:21+00:00,False,
