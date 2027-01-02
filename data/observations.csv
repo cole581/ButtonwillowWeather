@@ -4379,3 +4379,4 @@ ts,temp_c,dew_c,rh,wind_ms,gust_ms,wind_dir,precip_rate_mmh,precip_accum_mm,pres
 2027-01-02T08:42:00Z,8.94,5.85,81.0,1.13,1.5,209.0,0.0,0.0,992.1,partly-cloudy-night,True,2027-01-02T08:45:13Z
 2027-01-02T08:55:00Z,8.7,5.97,83.0,1.03,1.5,214.0,0.0,0.0,992.4,partly-cloudy-night,True,2027-01-02T09:00:20Z
 2027-01-02T09:14:00Z,8.54,5.46,81.0,2.0,2.0,215.0,0.0,0.0,992.6,partly-cloudy-night,True,2027-01-02T09:15:14Z
+2027-01-02T09:27:00Z,7.48,4.95,84.0,2.0,2.0,194.0,0.0,0.0,992.7,partly-cloudy-night,True,2027-01-02T09:30:15Z
